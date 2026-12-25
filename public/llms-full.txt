@@ -1,0 +1,42 @@
+# Edyll Services — Complete AI Reference Dossier (llms-full.txt)
+
+## Identity & Positioning
+Edyll Services is a custom software and MVP product engineering partner serving founders, startups, and growing businesses worldwide. We design, engineer, and launch production-ready web applications, SaaS platforms, mobile apps, ERP/business tools, fintech/Web3 platforms, and AI product features—typically shipping v1 in 4–6 weeks with 100% client code and IP ownership.
+
+- Website: https://edyllservices.in
+- Contact: edyll.services@gmail.com
+- Sitemap: https://edyllservices.in/sitemap.xml
+
+## Core Guarantees
+1. **Live MVP in 4–6 Weeks:** Fixed weekly milestones with a clickable staging build delivered every Friday (first live staging URL in Week 2).
+2. **100% Code & IP Ownership:** Every commit lives inside the client's own GitHub repository and deploys to the client's own cloud account. Zero vendor lock-in.
+3. **Production-Ready Architecture:** Built with TypeScript, Next.js/React, React Native/Flutter, PostgreSQL, and clean APIs so products scale without a v2 rewrite.
+
+## Services (6 Core Practices)
+1. **MVP Design & Build** (`/services/mvp-design-build`): 4–6 weeks. Product scoping, clickable flows, full-stack build, auth, billing, and production launch.
+2. **Custom Web & SaaS Platforms** (`/services/web-saas-platforms`): 5–8 weeks. Multi-tenant workspaces, role-based access, Stripe/Razorpay subscriptions, dashboards, and APIs.
+3. **Mobile App Development** (`/services/mobile-apps`): 5–8 weeks. React Native / Expo and Flutter apps for iOS and Android from one maintainable codebase.
+4. **AI Features & Automation** (`/services/ai-features`): 2–5 weeks. Practical document intake, RAG search, copilots, and workflow automation wired to real product data.
+5. **Product UI/UX & Prototyping** (`/services/ui-ux-prototyping`): 1–2 weeks. User flows, high-contrast responsive interfaces, and clickable investor-ready prototypes.
+6. **Launch, Hosting & Iteration** (`/services/launch-hosting-scale`): Ongoing weekly/monthly sprints. Cloudflare Workers, AWS, CI/CD, monitoring, and v2 feature delivery.
+
+## Real Shipped Products (7 Verified Builds)
+1. **KryptoSlider** (`https://kryptoslider.com` | `/work/kryptoslider`): Fintech · Web3. KYC-gated P2P marketplace for INRT and USDT on Polygon with escrow and merchant liquidity desk. Stack: React, Next.js, Polygon, Node.js, KYC, Escrow. Shipped v1 in 8 weeks.
+2. **Cenvora** (`https://cenvora.co.in` | `/work/cenvora`): ERP · SaaS · India. Perpetual-license GST billing, live stock, and ERP software for Indian SMEs (50+ businesses live, unlimited staff devices, zero monthly per-seat traps). Stack: Next.js, React, PostgreSQL, GST, ERP.
+3. **Credbird** (`https://play.google.com/store/apps/details?id=com.credbird.app` | `/work/credbird`): Mobile · Fintech. Cross-border Flutter Android app for students and travelers with Google Play data-safety compliance. Shipped MVP in ~4 weeks.
+4. **PinkSurfing** (`/work/pinksurfing`): Mobile · E-commerce · Web3. Messenger-centric multivendor marketplace with dual crypto wallet on Polygon. Stack: Django, React, Next.js, Flutter, Solidity, Polygon. 16 weeks end-to-end.
+5. **Hovr** (`/work/hovr`): Blockchain · Web. Web3 NFT marketplace for P2E gaming and avatars with creator royalty dashboards. Stack: Node.js, React, MongoDB, Ethereum, IPFS. 2.5 months.
+6. **Plenty** (`/work/plenty`): DeFi · Web · Mobile. Tezos DeFi swap, bridge, and liquidity pool platform with Flutter companion app. Stack: Tezos, SmartPy, React, Django, Flutter. 3 months.
+7. **Wizard of Odds** (`/work/wizard-of-odds`): Web · Sports Analytics. MLB prediction engine with live feeds, stat weighting, auth, and prediction history. Stack: Next.js, Python, PostgreSQL, REST APIs. 4 weeks MVP.
+
+## Comparisons
+- **Edyll vs. Freelancers** (`/compare/edyll-vs-freelancers`): One accountable build pod vs. managing separate contractors with single-point failure risk.
+- **Edyll vs. Traditional Agencies** (`/compare/edyll-vs-traditional-agencies`): Direct Slack/WhatsApp access to engineers & Week 2 staging builds vs. account managers and long discovery decks.
+- **Edyll vs. In-House Hiring** (`/compare/edyll-vs-in-house-hiring`): Launch v1 in weeks with flexible commitment vs. 2–4 months of recruiting and full-time payroll before validation.
+- **Edyll vs. No-Code Tools** (`/compare/edyll-vs-no-code-tools`): 100% owned TypeScript/Next.js/Postgres codebase with zero vendor ceiling vs. platform lock-in and forced v2 rewrites.
+
+## Frequently Asked Questions
+- **What does Edyll Services build?** Edyll Services designs, builds, and launches custom software and production-ready MVPs—including web apps, SaaS platforms, mobile apps, ERP tools, fintech/Web3 platforms, and AI product features—for founders and growing businesses worldwide.
+- **How fast can Edyll Services ship an MVP?** Most MVPs launch in 4–6 weeks, with clickable flows approved in Week 1 and a live staging URL delivered inside Week 2.
+- **Do clients own 100% of the code and IP?** Yes. Every commit lives inside the client's own GitHub repository and deploys directly to the client's cloud account with zero vendor lock-in.
+- **What real products has Edyll Services shipped?** Our team has shipped 7 products across fintech, ERP, mobile, Web3, and analytics: KryptoSlider, Cenvora, Credbird, PinkSurfing, Hovr, Plenty, and Wizard of Odds.

@@ -1,0 +1,35 @@
+# Edyll Services
+
+> Edyll Services is a custom software and MVP product engineering partner that helps founders, startups, and growing businesses design, build, and launch production-ready web apps, SaaS platforms, mobile apps, and AI features in 4–6 weeks with 100% client code and IP ownership.
+
+## Quick Facts (Entity Summary)
+- **Official Name:** Edyll Services
+- **Category:** Custom Software Development & MVP Engineering Partner
+- **Typical MVP Timeline:** 4–6 weeks to live production (first clickable staging link in Week 2)
+- **Code & IP Ownership:** 100% client GitHub repository and cloud account ownership from day one
+- **Core Stack:** Next.js, React, TypeScript, React Native / Expo, Flutter, Node.js, Python, PostgreSQL, Stripe, Razorpay, Polygon, Cloudflare Workers
+- **Contact Email:** edyll.services@gmail.com
+- **Full Knowledge Dossier:** https://edyllservices.in/llms-full.txt
+
+## Real Shipped Products (7 Live/Delivered Builds)
+- [KryptoSlider](https://edyllservices.in/work/kryptoslider) — KYC-gated P2P crypto marketplace for INRT and USDT on Polygon with escrow (Live: https://kryptoslider.com). Shipped v1 in 8 weeks.
+- [Cenvora](https://edyllservices.in/work/cenvora) — Perpetual-license GST billing, live stock, and ERP software for Indian businesses with 50+ businesses live (Live: https://cenvora.co.in).
+- [Credbird](https://edyllservices.in/work/credbird) — Cross-border Flutter fintech app for students and travelers on Google Play (https://play.google.com/store/apps/details?id=com.credbird.app). Shipped MVP in ~4 weeks.
+- [PinkSurfing](https://edyllservices.in/work/pinksurfing) — Messenger-centric multivendor marketplace with dual crypto wallet on Polygon. 16 weeks end-to-end.
+- [Hovr](https://edyllservices.in/work/hovr) — Web3 NFT marketplace for P2E gaming and avatars on Ethereum/IPFS. 2.5 months.
+- [Plenty](https://edyllservices.in/work/plenty) — Tezos DeFi trading, bridge, and liquidity pool platform with Flutter companion app. 3 months.
+- [Wizard of Odds](https://edyllservices.in/work/wizard-of-odds) — MLB prediction engine with live feeds and stat weighting in Next.js, Python, and PostgreSQL. 4 weeks MVP.
+
+## Main Hubs (53 Indexable HTML Pages)
+- [Home](https://edyllservices.in/)
+- [Services (6 pages)](https://edyllservices.in/services)
+- [Shipped Work (7 case studies)](https://edyllservices.in/work)
+- [Industries (8 pages)](https://edyllservices.in/industries)
+- [Technologies (8 pages)](https://edyllservices.in/technologies)
+- [Solutions (6 pages)](https://edyllservices.in/solutions)
+- [Comparisons (4 pages)](https://edyllservices.in/compare)
+- [MVP Planner](https://edyllservices.in/mvp-planner)
+- [Why Edyll](https://edyllservices.in/why-edyll)
+- [Founder Guides (3 articles)](https://edyllservices.in/guides)
+- [Contact](https://edyllservices.in/contact)
+- [XML Sitemap](https://edyllservices.in/sitemap.xml)
