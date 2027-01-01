@@ -2,6 +2,7 @@
 
 import { AnimatePresence, motion } from "motion/react";
 import { CheckCircle2, Loader2, X } from "lucide-react";
+import Link from "next/link";
 import { useEffect, useState, type FormEvent } from "react";
 import { motionTokens } from "@/lib/motion";
 
@@ -16,6 +17,7 @@ export function DemoModal({ open, onClose }: DemoModalProps) {
   const [company, setCompany] = useState("");
   const [interest, setInterest] = useState("MVP Build (4–6 Weeks)");
   const [notes, setNotes] = useState("");
+  const [consent, setConsent] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [submitting, setSubmitting] = useState(false);
   const [submitted, setSubmitted] = useState(false);
@@ -38,6 +40,13 @@ export function DemoModal({ open, onClose }: DemoModalProps) {
       return;
     }
 
+    if (!consent) {
+      setError(
+        "Please confirm your consent to our Privacy Policy and Terms & Conditions before submitting."
+      );
+      return;
+    }
+
     setError(null);
     setSubmitting(true);
 
@@ -51,6 +60,7 @@ export function DemoModal({ open, onClose }: DemoModalProps) {
           company: company.trim(),
           interest,
           notes: notes.trim(),
+          consent: true,
         }),
       });
 
@@ -81,6 +91,7 @@ export function DemoModal({ open, onClose }: DemoModalProps) {
     setEmail("");
     setCompany("");
     setNotes("");
+    setConsent(false);
     onClose();
   };
 
@@ -255,6 +266,42 @@ export function DemoModal({ open, onClose }: DemoModalProps) {
                     placeholder="e.g., Building a B2B SaaS MVP for clinic scheduling with Stripe billing and WhatsApp reminders..."
                     className="mt-1.5 w-full border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-[#081B2C] focus:border-[#00A8A0]"
                   />
+                </div>
+
+                <div className="flex items-start gap-2.5 pt-1">
+                  <input
+                    id="demo-consent"
+                    type="checkbox"
+                    checked={consent}
+                    onChange={(e) => setConsent(e.target.checked)}
+                    required
+                    className="mt-1 h-4 w-4 shrink-0 accent-[#00A8A0] cursor-pointer"
+                  />
+                  <label
+                    htmlFor="demo-consent"
+                    className="text-xs leading-relaxed text-slate-600 cursor-pointer"
+                  >
+                    I consent to Edyll Services processing my details solely to
+                    respond to this inquiry under the{" "}
+                    <Link
+                      href="/privacy-policy"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="font-semibold text-[#006D68] underline underline-offset-2 hover:text-[#081B2C]"
+                    >
+                      Privacy Policy
+                    </Link>{" "}
+                    and{" "}
+                    <Link
+                      href="/terms-and-conditions"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="font-semibold text-[#006D68] underline underline-offset-2 hover:text-[#081B2C]"
+                    >
+                      Terms &amp; Conditions
+                    </Link>
+                    . *
+                  </label>
                 </div>
 
                 <div className="pt-2 flex flex-col-reverse gap-2 sm:flex-row sm:justify-end">

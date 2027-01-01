@@ -6,6 +6,7 @@ interface DemoRequestBody {
   company?: string;
   interest?: string;
   notes?: string;
+  consent?: boolean;
 }
 
 export async function POST(request: Request) {
@@ -28,6 +29,16 @@ export async function POST(request: Request) {
   if (!name || !email.includes("@") || !company) {
     return NextResponse.json(
       { error: "Name, valid work email, and company are required." },
+      { status: 400 }
+    );
+  }
+
+  if (body.consent !== true) {
+    return NextResponse.json(
+      {
+        error:
+          "Consent to our Privacy Policy and Terms & Conditions is required to submit this inquiry.",
+      },
       { status: 400 }
     );
   }

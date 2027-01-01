@@ -114,9 +114,28 @@ export function Footer() {
           </div>
         </div>
 
-        <div className="mt-12 flex flex-col gap-3 border-t border-white/10 pt-8 text-xs text-slate-500 sm:flex-row sm:items-center sm:justify-between">
+        <div className="mt-12 flex flex-col gap-4 border-t border-white/10 pt-8 text-xs text-slate-500 sm:flex-row sm:items-center sm:justify-between">
           <p>© {new Date().getFullYear()} Edyll Services. All rights reserved.</p>
-          <p>Products built &amp; shipped by our engineering team.</p>
+          <div className="flex flex-wrap items-center gap-x-6 gap-y-2">
+            <Link
+              href="/privacy-policy"
+              className="text-slate-400 hover:text-white transition-colors"
+            >
+              Privacy Policy
+            </Link>
+            <Link
+              href="/terms-and-conditions"
+              className="text-slate-400 hover:text-white transition-colors"
+            >
+              Terms &amp; Conditions
+            </Link>
+            <span className="hidden sm:inline text-slate-700" aria-hidden="true">
+              •
+            </span>
+            <p className="text-slate-500">
+              Products built &amp; shipped by our engineering team.
+            </p>
+          </div>
         </div>
       </div>
     </footer>
