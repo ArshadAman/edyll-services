@@ -1,6 +1,7 @@
 "use client";
 
 import { CheckCircle2, Loader2 } from "lucide-react";
+import Link from "next/link";
 import { useState, type FormEvent } from "react";
 
 export function ContactForm() {
@@ -9,6 +10,7 @@ export function ContactForm() {
   const [company, setCompany] = useState("");
   const [interest, setInterest] = useState("MVP Build (4–6 Weeks)");
   const [notes, setNotes] = useState("");
+  const [consent, setConsent] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [submitting, setSubmitting] = useState(false);
   const [submitted, setSubmitted] = useState(false);
@@ -19,6 +21,13 @@ export function ContactForm() {
 
     if (!name.trim() || !email.includes("@") || !company.trim()) {
       setError("Please enter your name, a valid email, and company or project name.");
+      return;
+    }
+
+    if (!consent) {
+      setError(
+        "Please confirm your consent to our Privacy Policy and Terms & Conditions before submitting."
+      );
       return;
     }
 
@@ -35,6 +44,7 @@ export function ContactForm() {
           company: company.trim(),
           interest,
           notes: notes.trim(),
+          consent: true,
         }),
       });
       const data = (await res.json()) as { ok?: boolean; error?: string };
@@ -76,6 +86,7 @@ export function ContactForm() {
             setEmail("");
             setCompany("");
             setNotes("");
+            setConsent(false);
           }}
           className="mt-6 min-h-[44px] border border-slate-300 px-5 py-2.5 font-mono text-xs font-semibold uppercase tracking-wider text-[#081B2C] hover:bg-slate-50 cursor-pointer"
         >
@@ -192,6 +203,42 @@ export function ContactForm() {
           placeholder="e.g., Building a B2B SaaS MVP for clinic scheduling with Stripe billing and automated reminders..."
           className="mt-1.5 w-full border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-[#081B2C] focus:border-[#00A8A0]"
         />
+      </div>
+
+      <div className="flex items-start gap-3 pt-1">
+        <input
+          id="contact-consent"
+          type="checkbox"
+          checked={consent}
+          onChange={(e) => setConsent(e.target.checked)}
+          required
+          className="mt-1 h-4 w-4 shrink-0 accent-[#00A8A0] cursor-pointer"
+        />
+        <label
+          htmlFor="contact-consent"
+          className="text-xs leading-relaxed text-slate-600 cursor-pointer"
+        >
+          I consent to Edyll Services processing my submitted details solely to
+          respond to this project inquiry, in accordance with the{" "}
+          <Link
+            href="/privacy-policy"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="font-semibold text-[#006D68] underline underline-offset-2 hover:text-[#081B2C]"
+          >
+            Privacy Policy
+          </Link>{" "}
+          and{" "}
+          <Link
+            href="/terms-and-conditions"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="font-semibold text-[#006D68] underline underline-offset-2 hover:text-[#081B2C]"
+          >
+            Terms &amp; Conditions
+          </Link>
+          . You may withdraw consent at any time. *
+        </label>
       </div>
 
       <button
